@@ -1,0 +1,15 @@
+# Private keys - never commit
+keys.properties
+local.properties
+*.jks
+*.keystore
+
+# Android / Gradle build output
+.gradle/
+build/
+app/build/
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
